@@ -1,3 +1,6 @@
+> **Free half-kit.** This repo carries the framework text itself — read it, use it, no payment.
+> **Full kit (7-attempt discipline + the five-shape failure checklist):** https://labaxia.gumroad.com/l/olcns — $9.90, 7-day access. A discipline kit, not a magic prompt.
+
 # 稳态约束体 · Steady-State Constraint Body
 
 A one-page text framework for model output stability. It does not add knowledge, does not change model parameters, and does not promise to remove every error. It only does one thing: before the model speaks, it lays out the user's intent, the task boundary, the order of output, and the boundary rules as a single executable path — so that off-topic answers, self-expanded scope, self-contradiction and unsourced claims get squeezed out. Diagnose first, conclude last, and every conclusion carries its grade: certain / inferred / no evidence. There is no fourth grade.
